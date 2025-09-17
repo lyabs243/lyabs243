@@ -1,23 +1,93 @@
-<h1 align="center">Hi 👋, I'm Loïc Yabili</h1>
-<h3 align="center">A freelancer mobile developer working on Flutter</h3>
+<div align="center">
 
-<p align="left"> <a href="https://twitter.com/lyabs243" target="blank"><img src="https://img.shields.io/twitter/follow/lyabs243?logo=twitter&style=for-the-badge" alt="lyabs243" /></a> </p>
+# Hi 👋, I'm Loïc Yabili
 
-- 👨‍💻 All of my projects are available at [https://lyabs243.notifygroup.org/](https://lyabs243.notifygroup.org/)
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=2F81F7&center=true&vCenter=true&width=600&lines=Flutter+Mobile+Developer;Freelancer+%26+Problem+Solver;Building+Amazing+Mobile+Apps;Always+Learning+New+Technologies)](https://git.io/typing-svg)
 
-- 💬 Ask me about **flutter**
-
-- 📫 How to reach me **loicyabili@gmail.com**
-
-- 🤝 Hire me on [Fiverr](https://www.fiverr.com/locyabili)
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/lyabs243" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="lyabs243" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/loicyabili" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="loicyabili" height="30" width="40" /></a>
-<a href="https://fb.com/loic.yabili" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="loic.yabili" height="30" width="40" /></a>
-<a href="https://instagram.com/lyabs243" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="lyabs243" height="30" width="40" /></a>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=lyabs243&label=Profile%20views&color=0e75b6&style=flat" alt="lyabs243" />
+  <a href="https://twitter.com/lyabs243" target="blank">
+    <img src="https://img.shields.io/twitter/follow/lyabs243?logo=twitter&style=for-the-badge" alt="lyabs243" />
+  </a>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.android.com" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a> <a href="https://dart.dev" target="_blank"> <img src="https://www.vectorlogo.zone/logos/dartlang/dartlang-icon.svg" alt="dart" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://flutter.dev" target="_blank"> <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> </p>
+</div>
+
+## 🚀 About Me
+
+<table>
+<tr>
+<td>
+
+👨‍💻 **Portfolio:** [lyabs243.notifygroup.org](https://lyabs243.notifygroup.org/)  
+💼 **Freelance:** Available on [Fiverr](https://www.fiverr.com/locyabili)  
+💬 **Ask me about:** Flutter, Dart, Mobile Development, Firebase  
+📫 **Reach me:** loicyabili@gmail.com  
+⚡ **Fun fact:** I love turning ideas into beautiful mobile experiences!
+
+</td>
+<td>
+
+### 🔭 Currently Working On
+- 🏗️ Building scalable Flutter applications
+- 📱 Cross-platform mobile solutions
+- 🔧 Improving development workflows
+- 📚 Exploring new Flutter packages and tools
+
+</td>
+</tr>
+</table>
+
+## 📊 GitHub Statistics
+
+<div align="center">
+  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=lyabs243&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true&cache_seconds=1800" />
+  <img width="48%" src="https://github-readme-streak-stats.herokuapp.com/?user=lyabs243&theme=tokyonight&hide_border=true&date_format=M%20j%5B%2C%20Y%5D" />
+</div>
+
+<div align="center">
+  <img width="60%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lyabs243&layout=compact&theme=tokyonight&hide_border=true&cache_seconds=1800" />
+</div>
+
+## 🌐 Connect with me
+
+<div align="center">
+
+[![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/lyabs243)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/loicyabili)
+[![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://fb.com/loic.yabili)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/lyabs243)
+
+</div>
+
+## 🛠️ Technologies & Tools
+
+<div align="center">
+
+### 📱 Mobile Development
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
+![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
+![iOS](https://img.shields.io/badge/iOS-000000?style=for-the-badge&logo=ios&logoColor=white)
+
+### ☁️ Backend & Database
+![Firebase](https://img.shields.io/badge/Firebase-039BE5?style=for-the-badge&logo=Firebase&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white)
+![REST API](https://img.shields.io/badge/REST-02569B?style=for-the-badge&logo=rest&logoColor=white)
+
+### 🔧 Tools & Platforms
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
+![Android Studio](https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=android-studio&logoColor=white)
+
+</div>
+
+---
+
+<div align="center">
+
+*"Code is like humor. When you have to explain it, it's bad."* – Cory House
+
+**Thanks for visiting my profile! Feel free to reach out for Flutter development opportunities! 🚀**
+
+</div>
