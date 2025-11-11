@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Loïc Yabili</h1>
-<h3 align="center">A freelancer mobile developer working on Flutter</h3>
+<h3 align="center">AI Agents Engineer and Automation, Scalable AI Developer</h3>
 
 <p align="left"> <a href="https://twitter.com/lyabs243" target="blank"><img src="https://img.shields.io/twitter/follow/lyabs243?logo=twitter&style=for-the-badge" alt="lyabs243" /></a> </p>
 
